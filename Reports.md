@@ -1,5 +1,10 @@
 ### Requirements
 
-* Reports must be in PDF format. 
-* Do not just copy your code.
+* Reports must be in PDF format
+  - If you use Word etc., export to PDF!
+  - Make sure your equations are exported correctly and readable!
+* No hand-written text or figures. Use your favorite vector graphics tool for figures (Inkscape, Google Draw etc.)!
+* Do not just copy your code. 
+  - Explain your thoughts!
+  - Write are interested _why_ you chose a specific approach.
 * Be concise.   
