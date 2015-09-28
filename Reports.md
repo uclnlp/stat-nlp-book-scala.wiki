@@ -6,5 +6,5 @@
 * No hand-written text or figures. Use your favorite vector graphics tool for figures (Inkscape, Google Drawings, Keynote etc.)!
 * Do not just copy your code. 
   - Explain your thoughts!
-  - Write are interested _why_ you chose a specific approach.
+  - We are interested _why_ you chose a specific approach.
 * Be concise.   
