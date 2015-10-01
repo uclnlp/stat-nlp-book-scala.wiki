@@ -14,12 +14,12 @@ OR install Scala with IntelliJ, with the Scala plugin, instructions given [here]
 * Download [here](https://git-scm.com/downloads)
 * Installation instructions [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-Though we find the git command line the optimal choice, you might want to use a client like (GitHub Desktop)[https://desktop.github.com/]
+Though we find the git command line the optimal choice, you might want to use a client like [GitHub Desktop](https://desktop.github.com/)
 
 
 ##### IntelliJ IDEA IDE
 * Download [here](https://www.jetbrains.com/idea/download/)
 * Installation instructions [here](https://www.jetbrains.com/idea/help/basics-and-installation.html)
 
-SBT
+##### SBT
 * Installation instructions [here](http://www.scala-sbt.org/release/tutorial/Setup.html)
