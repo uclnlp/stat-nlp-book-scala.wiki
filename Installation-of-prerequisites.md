@@ -1,0 +1,25 @@
+To run the stat-nlp-book, you will need to have the following programs/environments installed:
+
+##### Java Development Kit (JDK)
+* Download [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* Installation instructions [here](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html)
+
+##### Scala programming language
+* Download: [here](http://www.scala-lang.org/download/)
+* Installation instructions: [here](http://www.scala-lang.org/download/install.html)
+
+OR install Scala with IntelliJ, with the Scala plugin, instructions given [here](https://www.jetbrains.com/idea/help/creating-and-running-your-scala-application.html)
+
+##### Git version control system
+* Download [here](https://git-scm.com/downloads)
+* Installation instructions [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+Though we find the git command line the optimal choice, you might want to use a client like (GitHub Desktop)[https://desktop.github.com/]
+
+
+##### IntelliJ IDEA IDE
+* Download [here](https://www.jetbrains.com/idea/download/)
+* Installation instructions [here](https://www.jetbrains.com/idea/help/basics-and-installation.html)
+
+SBT
+* Installation instructions [here](http://www.scala-sbt.org/release/tutorial/Setup.html)
