@@ -25,6 +25,7 @@ Though we find the git command line the optimal choice, you might want to use a 
 ##### IntelliJ IDEA IDE
 * Download [here](https://www.jetbrains.com/idea/download/)
 * Installation instructions [here](https://www.jetbrains.com/idea/help/basics-and-installation.html)
+* Make sure you are able to run a toy Scala project in IntelliJ as instructed [here](https://www.jetbrains.com/idea/help/creating-and-running-your-scala-application.html)
 
 ##### SBT
 * Installation instructions [here](http://www.scala-sbt.org/release/tutorial/Setup.html)
