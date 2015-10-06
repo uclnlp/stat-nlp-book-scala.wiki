@@ -28,6 +28,7 @@ Though we find the git command line the optimal choice, you might want to use a 
 
 ##### SBT
 * Installation instructions [here](http://www.scala-sbt.org/release/tutorial/Setup.html)
+* If you get out of memory errors when compiling the stat-nlp-book, increase the sbt heap size as instructed [here](http://stackoverflow.com/questions/15280839/how-to-set-heap-size-for-sbt)
 
 ##### Setting up Paths
 * If you downloaded binaries, make sure to set up a path to them so that you can run scala, git, mvn etc. from anywhere on your machine. To do this follow the instructions [here](http://hathaway.cc/post/69201163472/how-to-edit-your-path-environment-variables-on-mac), but adapt depending on where you put scala, git, mvn etc.
