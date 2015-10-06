@@ -2,6 +2,7 @@ To run the stat-nlp-book, you will need to have the following programs/environme
 
 ##### Maven
 * If you use Mac OS with homebrew simply do `brew install maven`
+* If you use Windows, you might want to follow [these instructions](http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 * Otherwise, follow installation instructions [here](https://maven.apache.org/install.html)
 
 ##### Java Development Kit (JDK)
