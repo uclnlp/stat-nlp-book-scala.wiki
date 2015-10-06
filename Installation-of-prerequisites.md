@@ -25,4 +25,4 @@ Though we find the git command line the optimal choice, you might want to use a 
 * Installation instructions [here](http://www.scala-sbt.org/release/tutorial/Setup.html)
 
 ##### Maven
-* https://maven.apache.org/install.html
+* Installation instructions [here](https://maven.apache.org/install.html)
