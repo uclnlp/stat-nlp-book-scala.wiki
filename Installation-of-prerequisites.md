@@ -1,5 +1,9 @@
 To run the stat-nlp-book, you will need to have the following programs/environments installed:
 
+##### Maven
+* If you use Mac OS with homebrew simply do `brew install maven`
+* Otherwise, follow installation instructions [here](https://maven.apache.org/install.html)
+
 ##### Java Development Kit (JDK)
 * Download [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * Installation instructions [here](https://www3.ntu.edu.sg/home/ehchua/programming/howto/JDK_Howto.html)
@@ -23,7 +27,3 @@ Though we find the git command line the optimal choice, you might want to use a 
 
 ##### SBT
 * Installation instructions [here](http://www.scala-sbt.org/release/tutorial/Setup.html)
-
-##### Maven
-* If you use Mac OS with homebrew simply do `brew install maven`
-* Otherwise, follow installation instructions [here](https://maven.apache.org/install.html)
