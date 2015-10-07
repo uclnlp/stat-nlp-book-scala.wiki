@@ -1,0 +1,6 @@
+- [Twitter Scala School](http://twitter.github.io/scala_school/)
+- [Scala Tutorial for Java Programmers](http://docs.scala-lang.org/tutorials/scala-for-java-programmers.html)
+- [Twitter Effective Scala](http://twitter.github.io/effectivescala/)
+- [Coursera: Functional Programming Principles in Scala](https://www.coursera.org/course/progfun)
+- [Odersky et al. (2008). Programming in Scala](http://www.cs.ucsb.edu/~benh/162/Programming-in-Scala.pdf)
+- [Odersky. (2014). Scala by Example](http://www.scala-lang.org/docu/files/ScalaByExample.pdf)
