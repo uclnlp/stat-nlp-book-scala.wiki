@@ -1,3 +1,4 @@
+- [Scala on StackOverflow](http://stackoverflow.com/tags/scala/info)
 - [Twitter Scala School](http://twitter.github.io/scala_school/)
 - [Scala Tutorial for Java Programmers](http://docs.scala-lang.org/tutorials/scala-for-java-programmers.html)
 - [Twitter Effective Scala](http://twitter.github.io/effectivescala/)
