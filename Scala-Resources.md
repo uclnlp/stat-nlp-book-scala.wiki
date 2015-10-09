@@ -1,5 +1,6 @@
 - [Scala on StackOverflow](http://stackoverflow.com/tags/scala/info)
 - [Twitter Scala School](http://twitter.github.io/scala_school/)
+- [Little Scala Exercises](http://scala-exercises.47deg.com/index.html)
 - [Scala Tutorial for Java Programmers](http://docs.scala-lang.org/tutorials/scala-for-java-programmers.html)
 - [Twitter Effective Scala](http://twitter.github.io/effectivescala/)
 - [Coursera: Functional Programming Principles in Scala](https://www.coursera.org/course/progfun)
